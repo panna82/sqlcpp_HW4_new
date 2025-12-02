@@ -1,0 +1,6 @@
+﻿  Проверка источников на наличие зависимостей модуля…
+  main.cpp
+  Компиляция…
+  main.cpp
+C:\Users\user\Desktop\Olesya\sqlcpp\HW4\main\main.cpp(121,22): warning C4553: "==": результат выражения не используется; вы хотели использовать "="?
+  test_sql.vcxproj -> C:\Users\user\Desktop\Olesya\sqlcpp\HW4\main\build\Debug\test_sql.exe

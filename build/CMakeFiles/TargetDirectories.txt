@@ -1,0 +1,3 @@
+C:/Users/user/Desktop/Olesya/sqlcpp/HW4/main/build/CMakeFiles/test_sql.dir
+C:/Users/user/Desktop/Olesya/sqlcpp/HW4/main/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/user/Desktop/Olesya/sqlcpp/HW4/main/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_sql.dir\\Debug\\main.obj",
+            "outputs": [
+                "C:\\Users\\user\\Desktop\\Olesya\\sqlcpp\\HW4\\main\\build\\test_sql.dir\\Debug\\vc143.pdb",
+                "test_sql.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

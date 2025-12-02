@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_sql.dir\\Debug\\main.obj",
+            "outputs": [
+                "test_sql.dir\\Debug\\main.cpp.ifc.dt.module.json",
+                "test_sql.dir\\Debug\\main.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
